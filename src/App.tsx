@@ -29,9 +29,15 @@ export const App = () => (
     {/* Main content (pushes down to clear fixed navbar height) */}
     <div className="pt-24 pb-10">
       <div className="max-w-7xl mx-auto px-4">
-        <h1 data-cy="page-title" className="text-3xl font-bold mb-4">Home page</h1>
-        <h1 data-cy="page-title" className="text-3xl font-bold mb-4">Tabs page</h1>
-        <h1 data-cy="page-title" className="text-3xl font-bold mb-8">Page not found</h1>
+        <h1 data-cy="page-title" className="text-3xl font-bold mb-4">
+          Home page
+        </h1>
+        <h1 data-cy="page-title" className="text-3xl font-bold mb-4">
+          Tabs page
+        </h1>
+        <h1 data-cy="page-title" className="text-3xl font-bold mb-8">
+          Page not found
+        </h1>
 
         <div className="tabs tabs-lifted mb-6">
           <a data-cy="Tab" href="#/" className="tab tab-active">
