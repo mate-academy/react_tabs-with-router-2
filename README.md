@@ -5,7 +5,7 @@ at `/tabs`. Each page should have the correct title `Home page` or `Tabs page`.
 The `Tabs` page should also show a `Tabs` component implemented in [React Tabs JS](https://github.com/mate-academy/react_tabs-js#react-tabs-js)
 or [React Tabs](https://github.com/mate-academy/react_tabs#react-tabs).
 
-> Here is [the working version](https://mate-academy.github.io/react_tabs-with-router)
+> Here is [the working version](https://mate-academy.github.io/layout_solutions/react_tabs-with-router/#/)
 
 1. Navigation with `Home` and `Tabs` links:
     - should be visible on every page;
@@ -21,6 +21,7 @@ or [React Tabs](https://github.com/mate-academy/react_tabs#react-tabs).
     - the URL should follow the next format `/tabs/:tabId` (use actual `tab.id` instead of `:tabId`);
     - replace `<a href="#...">` with `<Link to="/tabs/...">` and remove `onClick`;
     - **don't** use `NavLink` as `is-active` class is added to a parent element;
+    - tab should have `tab-active` class when its active
     - read `tabId` from the URL using [useParams](https://reactrouter.com/en/main/hooks/use-params) hook;
     - if the `tabId` does not match any tab show `Please select a tab` message instead of a tab content.
 1. The page should show the same content after a reload.

@@ -1,11 +1,11 @@
 /// <reference types="Cypress" />
 const page = {
-  title: () => cy.get('.title'),
+  title: () => cy.getByDataCy('page-title'),
   nav: () => cy.getByDataCy('Nav'),
   tabs: () => cy.getByDataCy('Tab'),
   assertContent: (text) => cy.getByDataCy('TabContent').should('have.text', text),
-  assertTabActive: index => page.tabs().eq(index).should('have.class', 'is-active'),
-  assertTabNotActive: index => page.tabs().eq(index).should('not.have.class', 'is-active'),
+  assertTabActive: index => page.tabs().eq(index).should('have.class', 'tab-active'),
+  assertTabNotActive: index => page.tabs().eq(index).should('not.have.class', 'tab-active'),
 };
 
 let failed = false;
@@ -130,9 +130,9 @@ describe('', () => {
     });
 
     it('should have correct link for each tab', () => {
-      page.tabs().eq(0).find('a').should('have.attr', 'href', '#/tabs/tab-1');
-      page.tabs().eq(1).find('a').should('have.attr', 'href', '#/tabs/tab-2');
-      page.tabs().eq(2).find('a').should('have.attr', 'href', '#/tabs/tab-3');
+      page.tabs().eq(0).should('have.attr', 'href', '#/tabs/tab-1');
+      page.tabs().eq(1).should('have.attr', 'href', '#/tabs/tab-2');
+      page.tabs().eq(2).should('have.attr', 'href', '#/tabs/tab-3');
     });
 
     it('should not have active tabs', () => {
